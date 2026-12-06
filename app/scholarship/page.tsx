@@ -151,7 +151,7 @@ export default function ScholarshipPage() {
       authors: "White, W. B., Hanes, V., Chauhan, V., & Pitt, B.",
       journal: "Hypertension",
       year: 2006,
-      citations: 18,
+      citations: 19,
       volume: "48",
       pages: "246-253"
     },
